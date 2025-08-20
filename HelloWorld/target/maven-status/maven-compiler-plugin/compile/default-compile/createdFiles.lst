@@ -1,0 +1,6 @@
+vn\iotstar\models\User.class
+vn\iotstar\controllers\LoginServlet.class
+vn\iotstar\controllers\LogoutServlet.class
+vn\iotstar\controllers\DashboardCookieServlet.class
+vn\iotstar\controllers\LoginWithCookieServlet.class
+vn\iotstar\controllers\DashboardServlet.class
